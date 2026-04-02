@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura | Crafted Experiences</title>
+    <meta name="description" content="Aura Cafe: A luxury coffee experience. Discover our crafted menu, expert baristas, and inviting ambiance.">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+    <!-- Boxicons for icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="dark-mode"> <!-- Start in dark mode for premium feel, togglable to light -->
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">AURA.</a>
+            <div class="nav-links">
+                <a href="#about" class="nav-link">Our Story</a>
+                <a href="#menu" class="nav-link">Menu</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#contact" class="nav-link">Visit Us</a>
+            </div>
+            <div class="nav-utils">
+                <button id="theme-toggle" class="icon-btn" aria-label="Toggle theme">
+                    <i class='bx bx-sun'></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-section">
+        <div class="hero-video-wrapper">
+            <video autoplay muted loop playsinline class="hero-video">
+                <source src="assets/hero video.mp4" type="video/mp4">
+            </video>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title reveal-text">Crafted Experiences,<br>Not Just Coffee</h1>
+            <p class="hero-subtitle reveal-text delay-1">Elevating your daily ritual into a moment of pure luxury.</p>
+            <div class="hero-cta-group reveal-text delay-2">
+                <a href="#menu" class="btn btn-primary">Explore Menu <i class='bx bx-right-arrow-alt'></i></a>
+                <a href="#about" class="btn btn-secondary">Discover More</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span class="scroll-text">Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+        <div class="container about-grid">
+            <div class="about-images">
+                <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&q=80&w=800" alt="Coffee pouring" class="about-img main-img reveal-img">
+                <img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?auto=format&fit=crop&q=80&w=600" alt="Latte art" class="about-img sub-img reveal-img delay-1">
+            </div>
+            <div class="about-text">
+                <span class="section-tag reveal-up">Our Heritage</span>
+                <h2 class="section-title reveal-up delay-1">Mastery in Every Drop</h2>
+                <p class="section-desc reveal-up delay-2">We believe coffee is an art form. Sourced responsibly from the highest altitudes and roasted to perfection, our beans tell a story of dedication. Every cup we serve is a testament to the uncompromising pursuit of excellence.</p>
+                <div class="features-list reveal-up delay-3">
+                    <div class="feature-item">
+                        <i class='bx bx-leaf'></i>
+                        <span>Ethically Sourced Organic Beans</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class='bx bx-droplet'></i>
+                        <span>Artisan Roasting Process</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class='bx bx-award'></i>
+                        <span>Award-Winning Baristas</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Signature Menu Section -->
+    <section id="menu" class="section menu-section">
+        <div class="container">
+            <div class="section-header text-center reveal-up">
+                <span class="section-tag">Curated Selection</span>
+                <h2 class="section-title">The Signature Collection</h2>
+                <p class="section-desc centered">Meticulously crafted beverages and culinary delights to awaken your senses.</p>
+            </div>
+            
+            <div class="menu-categories reveal-up delay-1">
+                <button class="category-btn active" data-filter="coffee">Coffee</button>
+                <button class="category-btn" data-filter="pastry">Pastries</button>
+                <button class="category-btn" data-filter="specials">Specials</button>
+            </div>
+
+            <div class="menu-grid">
+                <!-- Menu Item 1 -->
+                <div class="menu-card reveal-up" data-category="coffee">
+                    <div class="menu-card-inner">
+                        <div class="menu-img-container">
+                            <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&q=80&w=600" alt="Araku Valley Espresso" loading="lazy">
+                        </div>
+                        <div class="menu-info">
+                            <div class="menu-header">
+                                <h3 class="menu-name">Araku Valley Grand Reserve</h3>
+                                <span class="menu-price">₹450</span>
+                            </div>
+                            <p class="menu-notes">Notes of dark mahogany, hazelnut, and wild berries. Exquisitely roasted single-origin Indian estate blend.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 2 -->
+                <div class="menu-card reveal-up delay-1" data-category="coffee">
+                    <div class="menu-card-inner">
+                        <div class="menu-img-container">
+                            <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&q=80&w=600" alt="Velvet Flat White" loading="lazy">
+                        </div>
+                        <div class="menu-info">
+                            <div class="menu-header">
+                                <h3 class="menu-name">Silk-Foam Flat White</h3>
+                                <span class="menu-price">₹380</span>
+                            </div>
+                            <p class="menu-notes">Impeccable micro-foam expertly textured and balanced over an intense double-ristretto pull.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 3 -->
+                <div class="menu-card reveal-up delay-2" data-category="specials">
+                    <div class="menu-card-inner">
+                        <div class="menu-img-container">
+                            <img src="https://images.unsplash.com/photo-1557006021-b85faa2bc5e2?auto=format&fit=crop&q=80&w=600" alt="Saffron Chai" loading="lazy">
+                        </div>
+                        <div class="menu-info">
+                            <div class="menu-header">
+                                <h3 class="menu-name">24K Golden Saffron Chai</h3>
+                                <span class="menu-price">₹550</span>
+                            </div>
+                            <p class="menu-notes">First-flush Assam brewed slowly with Kashmiri saffron, topped with a delicate touch of 24k edible gold leaf.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                 <!-- Menu Item 4 -->
+                <div class="menu-card reveal-up" data-category="pastry">
+                    <div class="menu-card-inner">
+                        <div class="menu-img-container">
+                            <img src="https://images.unsplash.com/photo-1608198093002-ad4e005484ec?auto=format&fit=crop&q=80&w=600" alt="Bun Maska" loading="lazy">
+                        </div>
+                        <div class="menu-info">
+                            <div class="menu-header">
+                                <h3 class="menu-name">Artisanal Bun Maska</h3>
+                                <span class="menu-price">₹220</span>
+                            </div>
+                            <p class="menu-notes">Hand-kneaded, wood-fired brioche generously filled with cultured French-style butter.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            
+            <div class="text-center reveal-up">
+                <a href="#" class="btn btn-outline" style="margin-top: 3rem;">View Full Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience / Gallery Section -->
+    <section id="experience" class="section experience-section">
+        <div class="container">
+             <div class="section-header text-center reveal-up">
+                <span class="section-tag">Atmosphere</span>
+                <h2 class="section-title">An Aesthetic Escape</h2>
+            </div>
+        </div>
+        <div class="gallery-wrapper reveal-up delay-1">
+            <div class="gallery-track">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&q=80&w=800" alt="Cafe interior" loading="lazy">
+                    <div class="gallery-overlay"><h4>Serene Ambience</h4></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1507133750070-4f114115e589?auto=format&fit=crop&q=80&w=800" alt="Barista working" loading="lazy">
+                    <div class="gallery-overlay"><h4>Expert Craftsmanship</h4></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?auto=format&fit=crop&q=80&w=800" alt="Coffee presentation" loading="lazy">
+                    <div class="gallery-overlay"><h4>Impeccable Presentation</h4></div>
+                </div>
+                 <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&q=80&w=800" alt="Quiet corners" loading="lazy">
+                    <div class="gallery-overlay"><h4>Intimate Spaces</h4></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section testimonial-section">
+        <div class="container testimonial-container reveal-up">
+            <i class='bx bxs-quote-left quote-icon'></i>
+            <div class="testimonial-slider">
+                <div class="testimonial-slide active">
+                    <p class="testimonial-text">"Not just the best coffee I've ever had, but an experience that completely shifted my morning paradigm. The attention to detail is staggering."</p>
+                    <h4 class="testimonial-author">Eleanor V.</h4>
+                    <span class="testimonial-role">Local Guide</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Contact -->
+    <section id="contact" class="section contact-section">
+        <div class="container contact-grid">
+            <div class="contact-info reveal-up">
+                <span class="section-tag">Connect</span>
+                <h2 class="section-title">Join The Experience</h2>
+                <p class="section-desc">Reserve a table or get in touch for private event inquiries.</p>
+                
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <i class='bx bx-map'></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>12-A, 100ft Road, Indiranagar<br>Bengaluru, 560038</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class='bx bx-time-five'></i>
+                        <div>
+                            <h4>Hours</h4>
+                            <p>Mon-Fri: 7am - 8pm<br>Sat-Sun: 8am - 9pm</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class='bx bx-envelope'></i>
+                        <div>
+                            <h4>Contact</h4>
+                            <p>hello@auracafe.com<br>+91 98765 43210</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="contact-form-container reveal-up delay-1">
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" required placeholder=" ">
+                        <label for="name">Your Name</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" required placeholder=" ">
+                        <label for="email">Email Address</label>
+                    </div>
+                    <div class="form-group">
+                        <select id="inquiry" required>
+                            <option value="" disabled selected>Nature of Inquiry</option>
+                            <option value="reservation">Table Reservation</option>
+                            <option value="events">Private Events</option>
+                            <option value="general">General Inquiry</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="4" required placeholder=" "></textarea>
+                        <label for="message">Message</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">Send Inquiry</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <h2 class="logo">AURA.</h2>
+                <p>The sanctuary for coffee connoisseurs and lovers of modern luxury.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram"><i class='bx bxl-instagram'></i></a>
+                    <a href="#" aria-label="Twitter"><i class='bx bxl-twitter'></i></a>
+                    <a href="#" aria-label="Facebook"><i class='bx bxl-facebook'></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-newsletter">
+                <h3>Subscribe to Our Newsletter</h3>
+                <p>Exclusive offers, events, and coffee culture delivered to your inbox.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your email address" required>
+                    <button type="submit" aria-label="Subscribe"><i class='bx bx-right-arrow-alt'></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-inner">
+                <p>&copy; 2026 Aura Cafe. All Rights Reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- GSAP for advanced animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
